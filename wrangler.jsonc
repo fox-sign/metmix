@@ -1,0 +1,7 @@
+{
+  "$schema": "https://schemas.cloudflare.com/wrangler/config-schema.json",
+  "name": "metmix-shikimori-proxy",
+  "main": "./shikimori-worker.js",
+  "compatibility_date": "2026-12-20",
+  "workers_dev": true
+}
